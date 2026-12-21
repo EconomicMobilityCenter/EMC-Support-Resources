@@ -1,0 +1,2847 @@
+{
+ "product": "ccmr-ww",
+ "title": "CCMR Weekly Workbook data dictionary",
+ "release": "admin",
+ "version": "1.0-draft",
+ "asOf": "2026-12-21",
+ "dataModel": "https://economicmobilitycenter.github.io/emc-data-model/",
+ "files": {
+  "student_roster": {
+   "label": "Student roster",
+   "file": "student_roster.csv",
+   "who": "Your district",
+   "system": "Your student information system (SIS), such as PowerSchool, Skyward, Frontline or Ascender",
+   "when": "Nightly",
+   "short": "SIS"
+  },
+  "student_demographics": {
+   "label": "Student demographics",
+   "file": "student_demographics.csv",
+   "who": "Your district",
+   "system": "Your SIS, from the demographic data you report to PEIMS",
+   "when": "Nightly",
+   "short": "SIS (PEIMS)"
+  },
+  "student_courses": {
+   "label": "Student courses",
+   "file": "student_courses.csv",
+   "who": "Your district",
+   "system": "Your SIS course enrollment records",
+   "when": "Nightly",
+   "short": "SIS"
+  },
+  "student_seniors": {
+   "label": "Student seniors",
+   "file": "student_seniors.csv",
+   "who": "Your district",
+   "system": "Your SIS, plus updates from counselors",
+   "when": "Nightly",
+   "short": "SIS"
+  },
+  "ibc": {
+   "label": "Industry-based certifications",
+   "file": "ibc.csv",
+   "who": "Your district",
+   "system": "Your SIS, the certifications you report to PEIMS",
+   "when": "Each PEIMS cycle",
+   "short": "SIS (PEIMS)"
+  },
+  "tsia2": {
+   "label": "TSIA2 scores",
+   "file": "tsia2.csv",
+   "who": "Your district",
+   "system": "AccuPlacer (College Board). Your district passes the export along unchanged.",
+   "when": "As students test",
+   "short": "AccuPlacer"
+  },
+  "sat": {
+   "label": "SAT scores",
+   "file": "sat.csv",
+   "who": "Your district",
+   "system": "College Board. Your district passes the export along unchanged.",
+   "when": "Monthly",
+   "short": "College Board"
+  },
+  "act": {
+   "label": "ACT scores",
+   "file": "act.csv",
+   "who": "Your district",
+   "system": "ACT. Your district passes the export along unchanged.",
+   "when": "Monthly",
+   "short": "ACT"
+  },
+  "fafsa_tasfa": {
+   "label": "FAFSA and TASFA",
+   "file": "fafsa_tasfa.csv",
+   "who": "Your district",
+   "system": "The state FAFSA portal or counselor uploads",
+   "when": "As updated",
+   "short": "FAFSA portal"
+  },
+  "applytx": {
+   "label": "ApplyTX applications",
+   "file": "applytx.csv",
+   "who": "Your district",
+   "system": "The ApplyTX portal or counselor uploads",
+   "when": "As updated",
+   "short": "ApplyTX"
+  },
+  "common_app": {
+   "label": "Common App applications",
+   "file": "common_app.csv",
+   "who": "Your district",
+   "system": "The Common App portal or counselor uploads",
+   "when": "As updated",
+   "short": "Common App"
+  },
+  "ccmr_ews": {
+   "label": "TEA CCMR Early Warning",
+   "file": "ccmr_ews.csv",
+   "who": "Your district",
+   "system": "TEA's CCMR Early Warning System. EMC uses TEA's values as they are.",
+   "when": "Weekly",
+   "short": "TEA"
+  },
+  "he_applications": {
+   "label": "College applications",
+   "file": "College applications file",
+   "who": "Dallas College",
+   "system": "Dallas College's student system",
+   "when": "Each term",
+   "promise": 1,
+   "short": "College system"
+  },
+  "he_enrollment": {
+   "label": "College enrollment",
+   "file": "College enrollment file",
+   "who": "Dallas College",
+   "system": "Dallas College's student system",
+   "when": "Each term",
+   "promise": 1,
+   "short": "College system"
+  },
+  "he_courses": {
+   "label": "Dallas College enrollments",
+   "file": "Dallas College enrollment file",
+   "who": "Dallas College",
+   "system": "Dallas College's student system",
+   "when": "Each term",
+   "promise": 1,
+   "short": "College system"
+  },
+  "he_credentials": {
+   "label": "College credentials",
+   "file": "College credentials file",
+   "who": "Dallas College",
+   "system": "Dallas College's student system",
+   "when": "Each term",
+   "promise": 1,
+   "short": "College system"
+  },
+  "x_attendance": {
+   "label": "Attendance",
+   "who": "Your district",
+   "system": "Your SIS",
+   "ext": 1,
+   "short": "SIS"
+  },
+  "x_staar": {
+   "label": "STAAR EOC results",
+   "who": "Your district",
+   "system": "STAAR results from TEA",
+   "ext": 1,
+   "short": "TEA"
+  },
+  "x_schedules": {
+   "label": "Course history",
+   "who": "Your district",
+   "system": "Your SIS course history",
+   "ext": 1,
+   "short": "SIS"
+  },
+  "x_activities": {
+   "label": "Extracurricular activities",
+   "who": "Your district",
+   "system": "Your SIS",
+   "ext": 1,
+   "short": "SIS"
+  },
+  "x_eduthings": {
+   "label": "EduThings (when available)",
+   "who": "Your district",
+   "system": "EduThings. Used as a backup when the district sends it, since it may not be up to date.",
+   "ext": 1,
+   "short": "EduThings"
+  },
+  "x_apib": {
+   "label": "AP and IB exam scores",
+   "who": "Your district",
+   "system": "Every AP and IB score file EMC receives for the student",
+   "ext": 1,
+   "short": "AP and IB score files"
+  },
+  "x_pathform": {
+   "label": "Promise Path Form",
+   "who": "Dallas County Promise",
+   "system": "The Promise Path Form students fill out",
+   "ext": 1,
+   "promise": 1,
+   "short": "Path Form"
+  },
+  "x_promise": {
+   "label": "Promise senior survey",
+   "who": "Dallas County Promise",
+   "system": "The Promise senior survey",
+   "ext": 1,
+   "promise": 1,
+   "short": "Senior survey"
+  },
+  "x_workready": {
+   "label": "Work-ready indicator",
+   "who": "Your district",
+   "system": "Your SIS",
+   "ext": 1,
+   "short": "SIS"
+  },
+  "x_crosswalk": {
+   "label": "TEA program of study crosswalk",
+   "who": "TEA",
+   "system": "The state's crosswalk of courses to programs of study and certifications",
+   "short": "TEA crosswalk",
+   "ext": 1
+  },
+  "x_onramps": {
+   "label": "OnRamps grades",
+   "who": "Your district",
+   "system": "OnRamps (UT Austin)",
+   "short": "OnRamps",
+   "ext": 1
+  }
+ },
+ "columns": {
+  "Counselor": {
+   "m": "The student's assigned school counselor.",
+   "s": [
+    [
+     "student_roster",
+     "counselor_name"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "counselor_name",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Student ID": {
+   "m": "The student's local ID number, assigned by your district.",
+   "s": [
+    [
+     "student_roster",
+     "local_id"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "student_id",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "First Name": {
+   "m": "Student's first name.",
+   "s": [
+    [
+     "student_roster",
+     "first_name"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "first_name",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Last Name": {
+   "m": "Student's last name.",
+   "s": [
+    [
+     "student_roster",
+     "last_name"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "last_name",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "College ID": {
+   "m": "The student's ID at their partner college, used to match college records.",
+   "s": [
+    [
+     "student_roster",
+     "college_id"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "college_id",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Cohort Year": {
+   "m": "The year the student is expected to graduate high school.",
+   "s": [
+    [
+     "student_roster",
+     "graduation_year"
+    ]
+   ],
+   "h": "Taken straight from the graduation_year field in student_roster.csv. Rolls to the next class on the cohort change date set in the workbook.",
+   "raw": "cohort_year",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Grade Level": {
+   "m": "The student's current grade, 9 to 12.",
+   "s": [
+    [
+     "student_roster",
+     "grade_level"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "grade_level",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Eco Dis": {
+   "m": "Whether the student qualifies as economically disadvantaged.",
+   "s": [
+    [
+     "student_demographics",
+     "eco_dis"
+    ]
+   ],
+   "h": "1 shows as Yes, 0 as No.",
+   "raw": "eco_dis",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "SPED": {
+   "m": "Whether the student currently receives special education services.",
+   "s": [
+    [
+     "student_demographics",
+     "special_ed_current"
+    ]
+   ],
+   "h": "1 shows as Yes, 0 as No.",
+   "raw": "sped",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "504": {
+   "m": "Whether the student has an active Section 504 plan.",
+   "s": [
+    [
+     "student_demographics",
+     "section_504"
+    ]
+   ],
+   "h": "1 shows as Yes, 0 as No.",
+   "raw": "s_504",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Emergent Bilingual": {
+   "m": "Whether the student is a current or monitored English learner.",
+   "s": [
+    [
+     "student_demographics",
+     "lep_status"
+    ]
+   ],
+   "h": "1 shows as Yes, 0 as No.",
+   "raw": "emergent_bilingual",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Total High School Credits": {
+   "m": "Total high school credits the student has earned.",
+   "s": [
+    [
+     "student_courses",
+     "credits_earned"
+    ]
+   ],
+   "h": "Adds up the credits_earned field across all of the student's courses in student_courses.csv, including past years.",
+   "raw": "total_hs_credits",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Advanced Diploma": {
+   "m": "Whether the student is on a graduation plan with an endorsement.",
+   "s": [
+    [
+     "student_roster",
+     "grad_type_code"
+    ]
+   ],
+   "h": "Yes when the graduation plan code in student_roster.csv includes an endorsement.",
+   "raw": "advanced_diploma",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Work Ready": {
+   "m": "Whether the student meets the workforce-readiness indicator.",
+   "s": [
+    [
+     "student_roster",
+     "(IEP codes)"
+    ]
+   ],
+   "h": "Set from the student's IEP codes in the roster.",
+   "raw": "work_ready",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Unweighted GPA": {
+   "m": "The student's cumulative unweighted high school GPA.",
+   "s": [
+    [
+     "student_roster",
+     "cumulative_gpa"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "unweighted_gpa",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Weighted GPA": {
+   "m": "The student's cumulative weighted high school GPA, counting honors, AP and dual credit.",
+   "s": [
+    [
+     "student_roster",
+     "weighted_gpa"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "weighted_gpa",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "GPA Band": {
+   "m": "The student's weighted GPA grouped into a range.",
+   "s": [
+    [
+     "student_roster",
+     "weighted_gpa"
+    ]
+   ],
+   "h": "Groups the weighted GPA: below 2.0, 2.0 to 2.49, 2.5 to 2.99, 3.0 to 3.49, or 3.5 and up.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Advisor": {
+   "m": "The student's assigned college advisor, if different from the counselor.",
+   "s": [
+    [
+     "student_seniors",
+     "college_advisor_name"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "advisor_name",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "A-F CCMR": {
+   "m": "Whether the student has met CCMR for state A-F accountability.",
+   "s": [
+    [
+     "ccmr_ews",
+     "CCMR MET"
+    ]
+   ],
+   "h": "Shows Met when A-F CCMR is Yes and Not Met when it is No.",
+   "raw": "ccmr_af",
+   "calc": 1,
+   "p": 0,
+   "ok": 1,
+   "note": "EMC is building one standard calculation for all partners. Until then, this value comes from TEA's file."
+  },
+  "A-F CCMR Met": {
+   "m": "Whether the student has met CCMR for state A-F accountability.",
+   "s": [
+    [
+     "ccmr_ews",
+     "CCMR MET"
+    ]
+   ],
+   "h": "Shows Met when A-F CCMR is Yes and Not Met when it is No.",
+   "raw": "ccmr_af",
+   "calc": 1,
+   "p": 0,
+   "ok": 1,
+   "note": "EMC is building one standard calculation for all partners. Until then, this value comes from TEA's file."
+  },
+  "HB3 CCMR": {
+   "m": "Whether the student meets the HB3 college-ready indicator for the outcomes bonus.",
+   "s": [
+    [
+     "ccmr_ews",
+     "(HB3 CCMR indicator)"
+    ]
+   ],
+   "h": "Copied from TEA's file.",
+   "raw": "ccmr_hb3",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSIA Math Score": {
+   "m": "The student's TSIA2 math college-readiness score.",
+   "s": [
+    [
+     "tsia2",
+     "math_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "tsia2_math_crc",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSIA Math Diagnostic": {
+   "m": "The student's TSIA2 math diagnostic level.",
+   "s": [
+    [
+     "tsia2",
+     "math_diag_level"
+    ]
+   ],
+   "h": "Highest level across all attempts.",
+   "raw": "tsia2_math_diag_level",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSIA ELAR Score": {
+   "m": "The student's TSIA2 English language arts and reading score.",
+   "s": [
+    [
+     "tsia2",
+     "ela_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "tsia2_elar_crc",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSIA ELAR Essay": {
+   "m": "The student's TSIA2 essay score, 1 to 8.",
+   "s": [
+    [
+     "tsia2",
+     "ela_essay_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "tsia2_essay_score",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSIA ELAR Diagnostic": {
+   "m": "The student's TSIA2 ELAR diagnostic level.",
+   "s": [
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Highest level across all attempts.",
+   "raw": "tsia2_elar_diag_level",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "SAT Math": {
+   "m": "The student's SAT math score.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "sat_math",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "SAT Reading and Writing": {
+   "m": "The student's SAT evidence-based reading and writing score.",
+   "s": [
+    [
+     "sat",
+     "erw_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "sat_ebrw",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "ACT Math": {
+   "m": "The student's ACT math score.",
+   "s": [
+    [
+     "act",
+     "math_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "act_math",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "ACT English": {
+   "m": "The student's ACT English score.",
+   "s": [
+    [
+     "act",
+     "english_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "act_english",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "ACT Reading": {
+   "m": "The student's ACT reading score.",
+   "s": [
+    [
+     "act",
+     "reading_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "act_reading",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "ACT Composite": {
+   "m": "The student's ACT composite score.",
+   "s": [
+    [
+     "act",
+     "composite_score"
+    ]
+   ],
+   "h": "Highest score across all attempts.",
+   "raw": "act_composite",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Math Met": {
+   "m": "Whether the student has met the TSI math benchmark through any test. Shows TRUE or FALSE.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ]
+   ],
+   "h": "Met if any one of these is true:\nSAT math is 530 or higher.\nACT taken on or after Feb 15, 2023 (or with no test date): ACT math is 22 or higher.\nACT taken before Feb 15, 2023: composite is 23 or higher and ACT math is 19 or higher.\nTSIA2 math is 950 or higher.\nTSIA2 math is below 950 but the math diagnostic level is 6.",
+   "raw": "tsi_math_met",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI ELAR Met": {
+   "m": "Whether the student has met the TSI reading and writing benchmark through any test. Shows TRUE or FALSE.",
+   "s": [
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Met if any one of these is true:\nSAT EBRW is 480 or higher.\nACT taken on or after Feb 15, 2023 (or with no test date): ACT English plus ACT reading is 40 or higher.\nACT taken before Feb 15, 2023: composite is 23 or higher and ACT English is 19 or higher.\nTSIA2 ELAR is 945 or higher and the essay is 5 or higher.\nTSIA2 ELAR is below 945 but the ELAR diagnostic is 5 or higher and the essay is 5 or higher.",
+   "raw": "tsi_elar_met",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Met By Assessment": {
+   "m": "Whether the student has met both the TSI math and ELAR benchmarks.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ],
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Met when both TSI Math Met and TSI ELAR Met are TRUE. Otherwise Not Met.",
+   "raw": "tsi_met_by_assessment",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Math Met by": {
+   "m": "Which test met the TSI math benchmark: SAT, ACT-2023+, ACT-PRE2023, TSIA2-CRC or TSIA2-DIAG.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ]
+   ],
+   "h": "Blank unless TSI Math Met is TRUE. Checks the tests in this order and names the first one that meets the rule: SAT, ACT (2023 and later), ACT (before 2023), TSIA2 score, TSIA2 diagnostic.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI ELAR Met by": {
+   "m": "Which test met the TSI ELAR benchmark: SAT, ACT-2023+, ACT-PRE2023, TSIA2-CRC or TSIA2-DIAG.",
+   "s": [
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Blank unless TSI ELAR Met is TRUE. Checks the tests in this order and names the first one that meets the rule: SAT, ACT (2023 and later), ACT (before 2023), TSIA2 score, TSIA2 diagnostic.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Met (HS)": {
+   "m": "Whether the student has met both the TSI math and ELAR benchmarks. Repeated here from the student's high school record.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ],
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Met when both TSI Math Met and TSI ELAR Met are TRUE. Otherwise Not Met.",
+   "raw": "tsi_met_by_assessment",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Math Met (HS)": {
+   "m": "Whether the student has met the TSI math benchmark through any test. Shows TRUE or FALSE. Repeated here from the student's high school record.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ]
+   ],
+   "h": "Met if any one of these is true:\nSAT math is 530 or higher.\nACT taken on or after Feb 15, 2023 (or with no test date): ACT math is 22 or higher.\nACT taken before Feb 15, 2023: composite is 23 or higher and ACT math is 19 or higher.\nTSIA2 math is 950 or higher.\nTSIA2 math is below 950 but the math diagnostic level is 6.",
+   "raw": "tsi_math_met",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI ELAR Met (HS)": {
+   "m": "Whether the student has met the TSI reading and writing benchmark through any test. Shows TRUE or FALSE. Repeated here from the student's high school record.",
+   "s": [
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "Met if any one of these is true:\nSAT EBRW is 480 or higher.\nACT taken on or after Feb 15, 2023 (or with no test date): ACT English plus ACT reading is 40 or higher.\nACT taken before Feb 15, 2023: composite is 23 or higher and ACT English is 19 or higher.\nTSIA2 ELAR is 945 or higher and the essay is 5 or higher.\nTSIA2 ELAR is below 945 but the ELAR diagnostic is 5 or higher and the essay is 5 or higher.",
+   "raw": "tsi_elar_met",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Dual Credit Program": {
+   "m": "The student's dual credit program, for example Dual Credit, P-TECH or ECHS.",
+   "s": [
+    [
+     "he_courses",
+     "DUAL_CREDIT_COHORT"
+    ]
+   ],
+   "h": "Most recent term on record.",
+   "raw": "dual_credit_path",
+   "calc": 0,
+   "p": 0,
+   "np": [
+    [
+     "student_roster",
+     "ptech_flag"
+    ],
+    [
+     "student_roster",
+     "echs_flag"
+    ]
+   ],
+   "nph": "P-TECH or ECHS when the flag is 1, otherwise Dual Credit.",
+   "ok": 1,
+   "npnote": "If your district sends dual credit courses, this fills in from them. It may only show past terms, since college grades and credits often arrive later."
+  },
+  "Program": {
+   "m": "The student's dual credit program, for example Dual Credit, P-TECH or ECHS.",
+   "s": [
+    [
+     "he_courses",
+     "DUAL_CREDIT_COHORT"
+    ]
+   ],
+   "h": "Taken from the student's first course row in the dual credit data.",
+   "raw": "dual_credit_path",
+   "calc": 0,
+   "p": 0,
+   "np": [
+    [
+     "student_roster",
+     "ptech_flag"
+    ],
+    [
+     "student_roster",
+     "echs_flag"
+    ]
+   ],
+   "nph": "P-TECH or ECHS when the flag is 1, otherwise Dual Credit.",
+   "ok": 1
+  },
+  "Program Name": {
+   "m": "The degree or certificate plan the student is working toward, for example Associates of Arts or Level 1.",
+   "s": [
+    [
+     "he_courses",
+     "PROGRAM_TYPE"
+    ]
+   ],
+   "h": "Taken from the student's first course row in the dual credit data.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "College Credits Earned": {
+   "m": "College credit hours the student has completed and earned.",
+   "s": [
+    [
+     "he_courses",
+     "EARNED_UNITS"
+    ]
+   ],
+   "h": "Adds up earned hours across all terms.",
+   "raw": "dual_credit_earned",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "student_courses",
+     "dual_credits_earned"
+    ]
+   ],
+   "nph": "Adds up dual credits earned across all courses.",
+   "ok": 1,
+   "npnote": "If your district sends dual credit courses, this fills in from them. It may only show past terms, since college grades and credits often arrive later."
+  },
+  "College Credits Enrolled": {
+   "m": "College credit hours the student is registered for this term.",
+   "s": [
+    [
+     "he_courses",
+     "UNITS"
+    ],
+    [
+     "he_courses",
+     "ACAD_PERIOD_ID"
+    ],
+    [
+     "he_courses",
+     "Registration_Status"
+    ]
+   ],
+   "h": "Adds up registered hours for the current term, leaving out dropped courses.",
+   "raw": "dual_credit_enrolled",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "student_courses",
+     "credit_enrolled"
+    ],
+    [
+     "student_courses",
+     "dual_credit_flag"
+    ]
+   ],
+   "nph": "Adds up enrolled credits for courses where dual_credit_flag is 1.",
+   "ok": 1,
+   "npnote": "If your district sends dual credit courses, this fills in from them. It may only show past terms, since college grades and credits often arrive later."
+  },
+  "Dual Credit GPA": {
+   "m": "The student's cumulative GPA in college courses.",
+   "s": [
+    [
+     "he_enrollment",
+     "GPA_Cumulative_Institutional"
+    ]
+   ],
+   "h": "Most recent term on record.",
+   "raw": "dual_credit_gpa",
+   "calc": 0,
+   "p": 0,
+   "np": [
+    [
+     "student_roster",
+     "dual_credit_gpa"
+    ]
+   ],
+   "nph": "Copied as sent.",
+   "ok": 1,
+   "npnote": "If your district sends dual credit courses, this fills in from them. It may only show past terms, since college grades and credits often arrive later."
+  },
+  "Academic College Standing": {
+   "m": "The student's latest academic standing at the college, for example good standing or probation.",
+   "s": [
+    [
+     "he_enrollment",
+     "Latest_Academic_Standing"
+    ]
+   ],
+   "h": "Most recent term on record.",
+   "raw": "dual_credit_standing",
+   "calc": 0,
+   "p": 0,
+   "np": null,
+   "ok": 1
+  },
+  "Academic Standing": {
+   "m": "The student's latest academic standing at the college, for example good standing or probation.",
+   "s": [
+    [
+     "he_enrollment",
+     "Latest_Academic_Standing"
+    ]
+   ],
+   "h": "The student's latest standing at the college. Shows New Student when there is no standing yet.",
+   "raw": "dual_credit_standing",
+   "calc": 0,
+   "p": 0,
+   "np": null,
+   "ok": 1
+  },
+  "Associate Degree Earned": {
+   "m": "Whether the student has earned an associate degree.",
+   "s": [
+    [
+     "he_credentials",
+     "CREDENTIAL_TYPE"
+    ]
+   ],
+   "h": "Yes when a credential of type AA, AS or AAS is on record.",
+   "raw": "associate_degree",
+   "calc": 1,
+   "p": 0,
+   "np": null,
+   "ok": 1
+  },
+  "Level I or II Certification Earned": {
+   "m": "Whether the student has earned a Level I or Level II college certificate.",
+   "s": [
+    [
+     "he_credentials",
+     "CREDENTIAL_TYPE"
+    ]
+   ],
+   "h": "Yes when the student has a Level I or a Level II certificate on record, otherwise No.",
+   "raw": "credential_level_1, credential_level_2",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "ccmr_ews",
+     "Level 1 or 2 Cert"
+    ]
+   ],
+   "nph": "Copied from TEA's file.",
+   "ok": 1
+  },
+  "15 SCH Milestone": {
+   "m": "Whether the student has reached 15 college semester credit hours: Met, Projected (will reach it by term end) or Not Yet.",
+   "s": [
+    [
+     "he_courses",
+     "EARNED_UNITS"
+    ],
+    [
+     "he_courses",
+     "UNITS"
+    ],
+    [
+     "he_courses",
+     "ACAD_PERIOD_ID"
+    ]
+   ],
+   "h": "Met when Completed Hours is 15 or more. Projected when Hours Including Next Term is 15 or more. Otherwise Not Yet.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Completed Hours": {
+   "m": "College credit hours completed and earned.",
+   "s": [
+    [
+     "he_courses",
+     "EARNED_UNITS"
+    ]
+   ],
+   "h": "The student's total earned college credit hours.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Enrolled Hours": {
+   "m": "College credit hours registered this term.",
+   "s": [
+    [
+     "he_courses",
+     "UNITS"
+    ],
+    [
+     "he_courses",
+     "ACAD_PERIOD_ID"
+    ]
+   ],
+   "h": "Adds up credit hours for the student's courses in the current term. The workbook sets the current term (for example 2026FA).",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Next Term Hours": {
+   "m": "College credit hours already registered for next term.",
+   "s": [
+    [
+     "he_courses",
+     "UNITS"
+    ],
+    [
+     "he_courses",
+     "ACAD_PERIOD_ID"
+    ]
+   ],
+   "h": "Adds up credit hours for the student's courses in the next term. The workbook sets the next term (for example 2027SP).",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Dropped Hours": {
+   "m": "College credit hours the student dropped.",
+   "s": [
+    [
+     "he_courses",
+     "UNITS"
+    ],
+    [
+     "he_courses",
+     "DROP_DATE"
+    ]
+   ],
+   "h": "Adds up credit hours for courses that have a drop date. Blank when nothing was dropped.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Hours at Term End": {
+   "m": "Hours the student will have if they pass this term's courses.",
+   "s": [
+    [
+     "he_courses",
+     "EARNED_UNITS"
+    ],
+    [
+     "he_courses",
+     "UNITS"
+    ]
+   ],
+   "h": "Completed Hours plus Enrolled Hours.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Hours Including Next Term": {
+   "m": "Hours the student will have after this term and next term.",
+   "s": [
+    [
+     "he_courses",
+     "EARNED_UNITS"
+    ],
+    [
+     "he_courses",
+     "UNITS"
+    ]
+   ],
+   "h": "Completed Hours plus Enrolled Hours plus Next Term Hours.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Course Title": {
+   "m": "The college course, shown as subject, number and title.",
+   "s": [
+    [
+     "he_courses",
+     "COURSE_NAME"
+    ],
+    [
+     "he_courses",
+     "Title"
+    ]
+   ],
+   "h": "Joins the course code and title, for example ENGL-1301 Composition I.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Term": {
+   "m": "The college term the course is in, for example 2026FA.",
+   "s": [
+    [
+     "he_courses",
+     "ACAD_PERIOD_ID"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "Section": {
+   "m": "The college course section number.",
+   "s": [
+    [
+     "he_courses",
+     "Section_Number"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "Instructor": {
+   "m": "The college instructor for the section.",
+   "s": [
+    [
+     "he_courses",
+     "(instructor)"
+    ]
+   ],
+   "h": "Taken straight from the instructor on the course record.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1,
+   "note": "This field is being added to the EMC data model."
+  },
+  "Modality": {
+   "m": "How the course is taught: in person, online or hybrid.",
+   "s": [
+    [
+     "he_courses",
+     "INSTRUCTIONAL_FORMAT"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "Length in Weeks": {
+   "m": "How many weeks the course runs.",
+   "s": [
+    [
+     "he_courses",
+     "SECTION_WEEKS"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "Start-End": {
+   "m": "The course start and end dates.",
+   "s": [
+    [
+     "he_courses",
+     "Start_Date"
+    ],
+    [
+     "he_courses",
+     "End_Date"
+    ]
+   ],
+   "h": "Shown as a date range, for example Jan 21 - May 13.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "Hours": {
+   "m": "Credit hours for the course.",
+   "s": [
+    [
+     "he_courses",
+     "UNITS"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1,
+   "ok": 1
+  },
+  "Grade": {
+   "m": "The student's current (interim) grade in the course.",
+   "s": [
+    [
+     "he_courses",
+     "Interim_Grade"
+    ]
+   ],
+   "h": "Taken from the interim grade.",
+   "raw": "",
+   "calc": 1,
+   "p": 1,
+   "ok": 1
+  },
+  "A-F Career Status": {
+   "m": "Whether the student has met the career-ready part of CCMR for A-F accountability.",
+   "s": [
+    [
+     "ccmr_ews",
+     "IBC PEIMS 2026"
+    ],
+    [
+     "ccmr_ews",
+     "Level 1 or 2 Cert"
+    ],
+    [
+     "ibc",
+     "ibc_earned_flag"
+    ],
+    [
+     "x_eduthings",
+     "pos_status"
+    ]
+   ],
+   "h": "Uses TEA's file together with the student's certifications and program of study status.",
+   "raw": "career_af",
+   "calc": 1,
+   "p": 0,
+   "ok": 1,
+   "note": "EMC is moving this to a standard calculation based on the student's IBC and program of study status."
+  },
+  "Career Cluster": {
+   "m": "The career cluster the program of study belongs to.",
+   "s": [
+    [
+     "student_courses",
+     "service_ID"
+    ],
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "x_crosswalk",
+     "program of study match"
+    ],
+    [
+     "x_eduthings",
+     "program of study (backup)"
+    ]
+   ],
+   "h": "EMC matches the student's course history to programs of study using the state crosswalk. When your district also sends EduThings data, EMC uses it as a backup. The cluster is the one the matched program belongs to.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Program of Study": {
+   "m": "The CTE program of study.",
+   "s": [
+    [
+     "student_courses",
+     "service_ID"
+    ],
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "x_crosswalk",
+     "program of study match"
+    ],
+    [
+     "x_eduthings",
+     "program of study (backup)"
+    ]
+   ],
+   "h": "EMC matches the student's course history to programs of study using the state crosswalk. When your district also sends EduThings data, EMC uses it as a backup.",
+   "raw": "pos_name",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Program of Study Status": {
+   "m": "How far the student is in the program: Participant, Concentrator or Completer.",
+   "s": [
+    [
+     "student_courses",
+     "service_ID"
+    ],
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "x_crosswalk",
+     "program of study match"
+    ],
+    [
+     "x_eduthings",
+     "program of study (backup)"
+    ]
+   ],
+   "h": "EMC matches the student's course history to programs of study using the state crosswalk. When your district also sends EduThings data, EMC uses it as a backup. Participant, Concentrator or Completer depends on how many matched courses the student has completed.",
+   "raw": "pos_status",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Program of Study Courses": {
+   "m": "How many courses in the program the student has completed.",
+   "s": [
+    [
+     "student_courses",
+     "service_ID"
+    ],
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "x_crosswalk",
+     "program of study match"
+    ],
+    [
+     "x_eduthings",
+     "program of study (backup)"
+    ]
+   ],
+   "h": "EMC matches the student's course history to programs of study using the state crosswalk. When your district also sends EduThings data, EMC uses it as a backup. This counts the matched courses the student has completed.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Latest IBC": {
+   "m": "The most recent industry-based certification the student earned that counts for accountability.",
+   "s": [
+    [
+     "ibc",
+     "certification_name"
+    ],
+    [
+     "ibc",
+     "date_cert_taken"
+    ],
+    [
+     "ibc",
+     "ccmr_eligible_flag"
+    ]
+   ],
+   "h": "The most recent certification in ibc.csv where ccmr_eligible_flag is 1.",
+   "raw": "ibc_latest_aligned",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Highest Aligned IBC": {
+   "m": "The industry-based certification the student earned that lines up with this program of study.",
+   "s": [
+    [
+     "ibc",
+     "certification_name"
+    ],
+    [
+     "x_crosswalk",
+     "certification alignment"
+    ]
+   ],
+   "h": "The highest certification in ibc.csv that the state crosswalk lines up with this program of study.",
+   "raw": "ibc_latest_aligned",
+   "calc": 1,
+   "p": 0
+  },
+  "IBC Tier": {
+   "m": "The tier of the certification on TEA's IBC list.",
+   "s": [
+    [
+     "ibc",
+     "cert_code"
+    ],
+    [
+     "x_crosswalk",
+     "tier"
+    ]
+   ],
+   "h": "The certification's tier on TEA's IBC list.",
+   "raw": "",
+   "calc": 1,
+   "p": 0
+  },
+  "HB3 IBC Status": {
+   "m": "Whether the student has earned an IBC that counts for the HB3 outcomes bonus.",
+   "s": [
+    [
+     "ibc",
+     "ibc_earned_flag"
+    ]
+   ],
+   "h": "Yes when any record has ibc_earned_flag 1.",
+   "raw": "ibc_hb3",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "CTE Gap": {
+   "m": "What the student still needs for career-ready credit: an IBC, more courses, or both.",
+   "s": [
+    [
+     "student_courses",
+     "service_ID"
+    ],
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "x_crosswalk",
+     "program of study match"
+    ],
+    [
+     "ibc",
+     "certification_name"
+    ]
+   ],
+   "h": "If the student has no aligned IBC: IBC when they are a Concentrator or Completer, otherwise IBC + Course(s). If they have an aligned IBC: Course(s) when they are not yet a Completer, otherwise None.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Cohort": {
+   "m": "The year the student is expected to graduate high school.",
+   "s": [
+    [
+     "student_roster",
+     "graduation_year"
+    ]
+   ],
+   "h": "Taken straight from the graduation_year field in student_roster.csv. Rolls to the next class on the cohort change date set in the workbook.",
+   "raw": "cohort_year",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Highest AP Score": {
+   "m": "The student's highest AP exam score across all subjects.",
+   "s": [
+    [
+     "x_apib",
+     "AP scores"
+    ]
+   ],
+   "h": "The highest AP score across every AP score file EMC receives for the student.",
+   "raw": "highest_ap_score",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Highest IB Score": {
+   "m": "The student's highest IB exam score.",
+   "s": [
+    [
+     "x_apib",
+     "IB scores"
+    ]
+   ],
+   "h": "The highest IB score across every IB score file EMC receives for the student.",
+   "raw": "highest_ib_score",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Highest OnRamps College Grade": {
+   "m": "The student's highest OnRamps college grade.",
+   "s": [
+    [
+     "x_onramps",
+     "college grade"
+    ]
+   ],
+   "h": "The student's highest OnRamps college grade.",
+   "raw": "highest_onramps_grade",
+   "calc": 1,
+   "p": 0
+  },
+  "Course Name": {
+   "m": "The AP, IB or OnRamps course the student is taking.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 0
+  },
+  "Teacher": {
+   "m": "The course teacher.",
+   "s": [
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken straight from the teacher on the course record.",
+   "raw": "",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Current Course Grade": {
+   "m": "The student's current grade in the course.",
+   "s": [
+    [
+     "student_courses",
+     "grade_earned"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 0
+  },
+  "Next Step": {
+   "m": "What the student should do next to clear CCMR through this course, for example take the AP or IB exam in May.",
+   "s": [
+    [
+     "student_courses",
+     "grade_earned"
+    ],
+    [
+     "student_courses",
+     "ap_ib_flag"
+    ],
+    [
+     "student_courses",
+     "onramps_flag"
+    ]
+   ],
+   "h": "Grade Not Available when there is no current grade. Needs help in class when the grade is below 70. Otherwise Take AP/IB exam (May) for AP or IB courses and Qualify for OnRamps credit for OnRamps courses.",
+   "raw": "",
+   "calc": 1,
+   "p": 0
+  },
+  "College Prep Type": {
+   "m": "Which kind of college math support the student would need: None - TSI Met, Co-req, Dev Ed or Undetermined.",
+   "s": [
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ]
+   ],
+   "h": "None - TSI Met when TSI Math Met is TRUE. Otherwise Co-req when the TSIA2 math score is 910 or higher, Dev Ed when there is a lower TSIA2 math score, and Undetermined when there is no TSIA2 math score.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "College Prep Type 2": {
+   "m": "Which kind of college ELAR support the student would need: None - TSI Met, Co-req, Dev Ed or Undetermined.",
+   "s": [
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ]
+   ],
+   "h": "None - TSI Met when TSI ELAR Met is TRUE. Otherwise Co-req when the TSIA2 ELAR score is 930 or higher, Dev Ed when there is a lower TSIA2 ELAR score, and Undetermined when there is no TSIA2 ELAR score.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "College Prep ELAR Status": {
+   "m": "Where the student stands on TSI ELAR.",
+   "s": [
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "reading_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ]
+   ],
+   "h": "TSI Met plus the test that met it (for example TSI Met - TSIA2-CRC) when TSI ELAR Met is TRUE. In Progress when the student has a TSIA2 ELAR score but has not met. Not Attempted when there is no TSIA2 ELAR score.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "College Prep Math Status": {
+   "m": "Where the student stands on TSI math.",
+   "s": [
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "act",
+     "test_date"
+    ],
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ]
+   ],
+   "h": "TSI Met plus the test that met it (for example TSI Met - SAT) when TSI Math Met is TRUE. In Progress when the student has a TSIA2 math score but has not met. Not Attempted when there is no TSIA2 math score.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Path Interest": {
+   "m": "The career path the student picked on their Path Form.",
+   "s": [
+    [
+     "x_pathform",
+     "path interest"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "path_form_interest",
+   "calc": 0,
+   "p": 1
+  },
+  "Path Form Submitted": {
+   "m": "Whether the student submitted this year's Promise Path Form.",
+   "s": [
+    [
+     "x_pathform",
+     "submission"
+    ]
+   ],
+   "h": "Yes when a form is on file for this school year.",
+   "raw": "path_form_submitted",
+   "calc": 1,
+   "p": 1
+  },
+  "Path Status": {
+   "m": "Whether this year's Path Form is complete.",
+   "s": [
+    [
+     "x_pathform",
+     "latest submission"
+    ]
+   ],
+   "h": "Complete when the student has a Path Form submission date. Otherwise Not Complete. Students in special education are not listed on this tab.",
+   "raw": "",
+   "calc": 1,
+   "p": 1
+  },
+  "Form Version": {
+   "m": "Which Path Form the student filled out: 9-11 or 12.",
+   "s": [
+    [
+     "x_pathform",
+     "form version"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1
+  },
+  "Submission Date": {
+   "m": "Date of the student's latest Path Form.",
+   "s": [
+    [
+     "x_pathform",
+     "latest submission"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "",
+   "calc": 0,
+   "p": 1
+  },
+  "Forms This Year": {
+   "m": "How many Path Forms the student submitted this school year.",
+   "s": [
+    [
+     "x_pathform",
+     "submissions"
+    ]
+   ],
+   "h": "Counts forms this school year.",
+   "raw": "",
+   "calc": 1,
+   "p": 1
+  },
+  "Senior Survey Submitted": {
+   "m": "Whether the student completed the Promise senior survey.",
+   "s": [
+    [
+     "x_promise",
+     "senior survey"
+    ]
+   ],
+   "h": "Copied as sent.",
+   "raw": "senior_survey",
+   "calc": 0,
+   "p": 1
+  },
+  "Applied": {
+   "m": "Whether the student has applied to at least one college.",
+   "s": [
+    [
+     "he_applications",
+     "current_status"
+    ]
+   ],
+   "h": "Yes when any application is on record.",
+   "raw": "applied",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "application_status"
+    ],
+    [
+     "common_app",
+     "application_status"
+    ]
+   ],
+   "nph": "Yes when any ApplyTX or Common App application is Submitted or later."
+  },
+  "Applied to 3": {
+   "m": "Whether the student has applied to three or more colleges.",
+   "s": [
+    [
+     "he_applications",
+     "institution_id"
+    ]
+   ],
+   "h": "Yes when applications to three or more colleges are on record.",
+   "raw": "applied_three",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "institution_name"
+    ],
+    [
+     "common_app",
+     "institution_name"
+    ]
+   ],
+   "nph": "Yes when three or more colleges have a submitted application."
+  },
+  "Accepted": {
+   "m": "Whether the student has been admitted to a college.",
+   "s": [
+    [
+     "he_applications",
+     "current_status"
+    ]
+   ],
+   "h": "Yes when any application shows admitted.",
+   "raw": "accepted",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "application_status"
+    ],
+    [
+     "common_app",
+     "application_status"
+    ]
+   ],
+   "nph": "Yes when any application is Accepted."
+  },
+  "Enrolled": {
+   "m": "Whether the student has enrolled in college.",
+   "s": [
+    [
+     "he_applications",
+     "enroll"
+    ]
+   ],
+   "h": "Yes when the college marks the student enrolled.",
+   "raw": "postsecondary_enrolled",
+   "calc": 0,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "enrollment_intent"
+    ]
+   ],
+   "nph": "Yes when the student is Committed to a college."
+  },
+  "Financial Aid": {
+   "m": "Whether the student has submitted the FAFSA or TASFA.",
+   "s": [
+    [
+     "he_applications",
+     "fafsa_received"
+    ],
+    [
+     "he_applications",
+     "tasfa_received"
+    ]
+   ],
+   "h": "Yes when either is received.",
+   "raw": "financial_aid_status",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "fafsa_tasfa",
+     "application_status"
+    ]
+   ],
+   "nph": "Yes when the status is Submitted or Verified."
+  },
+  "Class, Teacher": {
+   "m": "The student's first scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_1",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 2": {
+   "m": "The student's second scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_2",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 3": {
+   "m": "The student's third scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_3",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 4": {
+   "m": "The student's fourth scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_4",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 5": {
+   "m": "The student's fifth scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_5",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 6": {
+   "m": "The student's sixth scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_6",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 7": {
+   "m": "The student's seventh scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_7",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "Class, Teacher 8": {
+   "m": "The student's eighth scheduled class and its teacher.",
+   "s": [
+    [
+     "student_courses",
+     "course_name"
+    ],
+    [
+     "student_courses",
+     "(teacher)"
+    ]
+   ],
+   "h": "Taken from the student's current courses in student_courses.csv: the class name and its teacher.",
+   "raw": "class_teacher_8",
+   "calc": 0,
+   "p": 0,
+   "ok": 1
+  },
+  "# Students": {
+   "m": "Number of students for this counselor.",
+   "s": [
+    [
+     "student_roster",
+     "local_id"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Met (count)": {
+   "m": "Number of this counselor's students where TSI Met By Assessment is Yes or Met.",
+   "s": [
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ],
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ],
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ],
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI Math Met (count)": {
+   "m": "Number of this counselor's students where TSI Math Met is Yes or Met.",
+   "s": [
+    [
+     "tsia2",
+     "math_score"
+    ],
+    [
+     "tsia2",
+     "math_diag_level"
+    ],
+    [
+     "sat",
+     "math_score"
+    ],
+    [
+     "act",
+     "math_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "TSI ELAR Met (count)": {
+   "m": "Number of this counselor's students where TSI ELAR Met is Yes or Met.",
+   "s": [
+    [
+     "tsia2",
+     "ela_score"
+    ],
+    [
+     "tsia2",
+     "ela_essay_score"
+    ],
+    [
+     "tsia2",
+     "ela_diag_level"
+    ],
+    [
+     "sat",
+     "erw_score"
+    ],
+    [
+     "act",
+     "english_score"
+    ],
+    [
+     "act",
+     "composite_score"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "A-F CCMR (count)": {
+   "m": "Number of this counselor's students where A-F CCMR is Yes or Met.",
+   "s": [
+    [
+     "ccmr_ews",
+     "CCMR MET"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Applied (1)": {
+   "m": "Number of this counselor's students where Applied is Yes or Met.",
+   "s": [
+    [
+     "he_applications",
+     "current_status"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "application_status"
+    ],
+    [
+     "common_app",
+     "application_status"
+    ]
+   ],
+   "nph": "Yes when any ApplyTX or Common App application is Submitted or later."
+  },
+  "Applied (3)": {
+   "m": "Number of this counselor's students where Applied to 3 is Yes or Met.",
+   "s": [
+    [
+     "he_applications",
+     "institution_id"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "applytx",
+     "institution_name"
+    ],
+    [
+     "common_app",
+     "institution_name"
+    ]
+   ],
+   "nph": "Yes when three or more colleges have a submitted application."
+  },
+  "Financial Aid (count)": {
+   "m": "Number of this counselor's students where Financial Aid is Yes or Met.",
+   "s": [
+    [
+     "he_applications",
+     "fafsa_received"
+    ],
+    [
+     "he_applications",
+     "tasfa_received"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "np": [
+    [
+     "fafsa_tasfa",
+     "application_status"
+    ]
+   ],
+   "nph": "Yes when the status is Submitted or Verified."
+  },
+  "IBC Earned": {
+   "m": "Number of this counselor's students where HB3 IBC Status is Yes or Met.",
+   "s": [
+    [
+     "ibc",
+     "ibc_earned_flag"
+    ]
+   ],
+   "h": "Counts this counselor's students. A student with more than one counselor counts for each of them.",
+   "raw": "",
+   "calc": 1,
+   "p": 0,
+   "ok": 1
+  },
+  "Dual Credit GPA (Summary)": {
+   "m": "The student's cumulative GPA in college courses.",
+   "s": [
+    [
+     "he_enrollment",
+     "GPA_Cumulative_Institutional"
+    ]
+   ],
+   "h": "The student's cumulative college GPA. Shows a dash when there is no GPA yet.",
+   "raw": "dual_credit_gpa",
+   "calc": 0,
+   "p": 0,
+   "np": [
+    [
+     "student_roster",
+     "dual_credit_gpa"
+    ]
+   ],
+   "nph": "Copied as sent.",
+   "ok": 1
+  },
+  "Program (Advanced Academics)": {
+   "m": "The type of advanced course: AP/IB or OnRamps.",
+   "s": [
+    [
+     "student_courses",
+     "ap_ib_flag"
+    ],
+    [
+     "student_courses",
+     "onramps_flag"
+    ]
+   ],
+   "h": "AP/IB when ap_ib_flag is 1, OnRamps when onramps_flag is 1.",
+   "raw": "",
+   "calc": 1,
+   "p": 0
+  }
+ },
+ "tabs": [
+  {
+   "name": "All Data",
+   "about": "Every column for every student, in one place.",
+   "promise": 0,
+   "columns": [
+    "Counselor",
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "Cohort Year",
+    "Grade Level",
+    "Eco Dis",
+    "SPED",
+    "504",
+    "Emergent Bilingual",
+    "Total High School Credits",
+    "Advanced Diploma",
+    "Work Ready",
+    "Unweighted GPA",
+    "Weighted GPA",
+    "GPA Band",
+    "Advisor",
+    "A-F CCMR",
+    "HB3 CCMR",
+    "TSI Met By Assessment",
+    "TSI Math Met",
+    "TSI Math Met by",
+    "SAT Math",
+    "ACT Math",
+    "TSIA Math Score",
+    "TSIA Math Diagnostic",
+    "TSI ELAR Met",
+    "TSI ELAR Met by",
+    "SAT Reading and Writing",
+    "ACT English",
+    "ACT Reading",
+    "ACT Composite",
+    "TSIA ELAR Score",
+    "TSIA ELAR Essay",
+    "TSIA ELAR Diagnostic",
+    "Dual Credit Program",
+    "College Credits Earned",
+    "Dual Credit GPA",
+    "Academic College Standing",
+    "College Credits Enrolled",
+    "Associate Degree Earned",
+    "A-F Career Status",
+    "Program of Study Status",
+    "Program of Study",
+    "Latest IBC",
+    "Level I or II Certification Earned",
+    "HB3 IBC Status",
+    "Highest AP Score",
+    "Highest IB Score",
+    "Highest OnRamps College Grade",
+    "College Prep Type",
+    "College Prep Type 2",
+    "College Prep ELAR Status",
+    "College Prep Math Status",
+    "Path Interest",
+    "Path Form Submitted",
+    "Senior Survey Submitted",
+    "Applied",
+    "Applied to 3",
+    "Financial Aid",
+    "Accepted",
+    "Enrolled",
+    "Class, Teacher",
+    "Class, Teacher 2",
+    "Class, Teacher 3",
+    "Class, Teacher 4",
+    "Class, Teacher 5",
+    "Class, Teacher 6",
+    "Class, Teacher 7",
+    "Class, Teacher 8"
+   ]
+  },
+  {
+   "name": "TSI By Assessment",
+   "about": "TSI-met rates by test pathway and who needs what next to become college-ready.",
+   "promise": 0,
+   "columns": [
+    "Counselor",
+    "Student ID",
+    "Last Name",
+    "First Name",
+    "Cohort Year",
+    "Grade Level",
+    "Eco Dis",
+    "SPED",
+    "504",
+    "Emergent Bilingual",
+    "A-F CCMR",
+    "Total High School Credits",
+    "Weighted GPA",
+    "Unweighted GPA",
+    "GPA Band",
+    "Work Ready",
+    "Advisor",
+    "TSI Met By Assessment",
+    "TSI Math Met",
+    "TSI Math Met by",
+    "SAT Math",
+    "ACT Math",
+    "TSIA Math Score",
+    "TSIA Math Diagnostic",
+    "TSI ELAR Met",
+    "TSI ELAR Met by",
+    "SAT Reading and Writing",
+    "ACT Composite",
+    "ACT English",
+    "ACT Reading",
+    "TSIA ELAR Score",
+    "TSIA ELAR Essay",
+    "TSIA ELAR Diagnostic"
+   ]
+  },
+  {
+   "name": "Counselors",
+   "about": "TSI-met rates and the senior pipeline, one row per counselor.",
+   "promise": 0,
+   "columns": [
+    "Counselor",
+    "# Students",
+    "TSI Met (count)",
+    "TSI Math Met (count)",
+    "TSI ELAR Met (count)",
+    "A-F CCMR (count)",
+    "Applied (1)",
+    "Applied (3)",
+    "Financial Aid (count)",
+    "IBC Earned"
+   ]
+  },
+  {
+   "name": "Dual Credit | Summary",
+   "about": "Dual credit enrollment, academic standing, credit hours and the 15-hour milestone.",
+   "promise": 1,
+   "columns": [
+    "Counselor",
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "College ID",
+    "Program",
+    "Program Name",
+    "15 SCH Milestone",
+    "Completed Hours",
+    "Enrolled Hours",
+    "Next Term Hours",
+    "Dropped Hours",
+    "Hours at Term End",
+    "Hours Including Next Term",
+    "Dual Credit GPA (Summary)",
+    "Academic Standing",
+    "TSI Met (HS)",
+    "TSI Math Met (HS)",
+    "TSI ELAR Met (HS)"
+   ]
+  },
+  {
+   "name": "Dual Credit | Details",
+   "about": "One row per dual credit course: section, term, hours and grade.",
+   "promise": 1,
+   "columns": [
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "College ID",
+    "Course Title",
+    "Term",
+    "Section",
+    "Instructor",
+    "Modality",
+    "Length in Weeks",
+    "Start-End",
+    "Hours",
+    "Grade"
+   ]
+  },
+  {
+   "name": "CTE",
+   "about": "Programs of study, concentrators, completers and industry-based certifications.",
+   "promise": 0,
+   "columns": [
+    "Counselor",
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "Cohort",
+    "Grade Level",
+    "A-F CCMR Met",
+    "CTE Gap",
+    "Career Cluster",
+    "Program of Study",
+    "Program of Study Status",
+    "Program of Study Courses",
+    "Highest Aligned IBC",
+    "IBC Tier"
+   ]
+  },
+  {
+   "name": "Advanced Academics",
+   "about": "Seniors not yet CCMR-met who are in an AP, IB or OnRamps course.",
+   "promise": 0,
+   "columns": [
+    "Counselor",
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "Cohort Year",
+    "Eco Dis",
+    "SPED",
+    "Emergent Bilingual",
+    "A-F CCMR",
+    "Next Step",
+    "Program (Advanced Academics)",
+    "Course Name",
+    "Teacher",
+    "Current Course Grade",
+    "Highest AP Score",
+    "Highest IB Score",
+    "Highest OnRamps College Grade"
+   ]
+  },
+  {
+   "name": "Path Form",
+   "about": "Dallas County Promise Path Form submissions and completion by grade.",
+   "promise": 1,
+   "columns": [
+    "Counselor",
+    "Path Status",
+    "Student ID",
+    "First Name",
+    "Last Name",
+    "Grade Level",
+    "Cohort",
+    "Form Version",
+    "Submission Date",
+    "Forms This Year"
+   ]
+  }
+ ]
+}
