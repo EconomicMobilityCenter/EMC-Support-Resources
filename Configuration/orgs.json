@@ -1,28 +1,35 @@
 {
   "public": {
     "displayName": "Economic Mobility Center",
-    "products": ["ccmr-weekly-workbook", "enrollment-pipeline-navigator"]
+    "products": ["ccmr-weekly-workbook", "enrollment-pipeline-navigator"],
+    "tags": ["promise"]
   },
   "garland-isd": {
     "displayName": "Garland ISD",
-    "products": ["ccmr-weekly-workbook"]
+    "products": ["ccmr-weekly-workbook"],
+    "tags": ["promise"]
   },
   "internal": {
     "displayName": "Admin View",
-    "products": ["all"]
+    "products": ["all"],
+    "tags": ["all"]
   },
   "dallas-college": {
     "displayName": "Dallas College",
     "products": ["enrollment-pipeline-navigator"],
     "productURLs": {
         "enrollment-pipeline-navigator": "https://webapps.dcccd.edu/tools/emcdisplay"
-    }
+    },
+    "tags": ["promise"]
   },
   "corpus-christi-isd": {
     "displayName": "Corpus Christi ISD",
-    "products": ["ccmr-weekly-workbook"]
+    "products": ["ccmr-weekly-workbook"],
+    "tags": ["non-promise"]
+  },
+  "duncanville-isd": {
+    "displayName": "Duncanville ISD",
+    "products": ["ccmr-weekly-workbook"],
+    "tags": ["promise"]
   }
-"duncanville-isd": {
-  "displayName": "Duncanville ISD",
-  "products": ["ccmr-weekly-workbook"]
 }
