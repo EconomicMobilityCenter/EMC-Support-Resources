@@ -6,7 +6,7 @@ category: "Training"
 group: "CCMR Weekly Workbook"
 order: 2
 type: "article"
-published: true
+published: false
 ---
 
 ![CCMR Weekly Workbook One Pager](/Artifacts/CCMRWW-Onepager.pdf)
